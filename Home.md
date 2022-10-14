@@ -1,2 +1,2 @@
-Welcome to the IGCSE PastPapers Opener wiki!
-Currently at work, sorry! Hehe
+Welcome to the CAIE PastPapers Opener wiki!
+_Need help?_ This is the place!
