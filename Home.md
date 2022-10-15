@@ -6,6 +6,7 @@ This should be very easy to use hopefully.
 
 # Features Explained
 ### Selecting Papers
+You'll get prompts one by one.
 This is simple, just enter the 
 * Subject code
 * Year (last 2 digs)
