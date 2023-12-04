@@ -1,42 +1,34 @@
-Welcome to the CAIE PastPapers Opener wiki!
-_Need help?_ This is the place!
+# CAIE PastPapersOpener Wiki
+ _Need help?_ This is the place!
 
-***
+## Entering Paper Code
+You'll be prompted to enter the paper code stepwise.
+Type out the paper code and hit {Enter}
 
-# Features Explained
-## Selecting Papers
-You'll be prompted to enter the paper code step by step.
-You just need to enter the:- 
-* Subject Code
-* Year (Last 2 digis)
-* Session (M for Feb/March, S for May/June, W for Oct/Nov)
-* Variant Number
+![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/7fdb26c2-66aa-484d-b551-c221fd574162)
+
+> [!TIP]
+> Type "B" to back to a previous option
 
 > [!NOTE]
-> Make sure you enter the paper code correctly, or you'll get a popup
+> Make sure you enter the paper code correctly, or you'll get an error
 
+## Preview/Download Papers
+![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/8656bbce-b84e-4101-b714-d73c4fdcbe9a)
 
-![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/0d8dcc10-e956-4ee3-bbe7-7d0734e8504f)
+You can choose to either download or preview papers. To select, just type "_D_" or "_P_" as desired. The app is in "_Preview_" mode by default. (You can change this at Settings)
 
-## Downloading/Viewing Papers
-You can choose to either download or view the selected paper. To select any, just type "_Download_" or "_View_" as desired. The app is in "_View_" mode by default.
-
-* If you select **view**, the program will open links to the PDFs in your default browser
-* If you select **download**, then the program will download the paper in the directory where the program is present
+* **Preview**  > Opens links to the PDFs in your default browser
+* **Download** > Downloads the paper in the current directory (where the program is present)
 
 > [!NOTE]
 > You can only change it at the beginning of the prompt
 
+## Customization
+![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/6ad139e7-597c-4f15-b8f9-ee8a2bf60487)
 
-![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/d9ba981c-bbdd-44ca-8447-0f2667a53f8c)
+1. **Confirmation Prompt** > Shows a yes/no prompt before opening/downloading the paper. If this is disabled it opens/downloads it directly
+2. **Default Mode** > The mode selected when you open the program
 
-# Installation
-1. **<a href="https://github.com/mrc2rules/IGCSE_PastPapers_Opener/releases/"><strong>Download the App »</strong></a>**
-2. Select Keep
-
-    ![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/ddbb1ba6-d5b3-4b7d-a05b-14655fd3bb63)
-4. Select Keep Anyway
- 
-   ![image](https://github.com/mrc2rules/CAIE_PastPapersOpener/assets/58372697/2e980d0b-4407-4cb7-acda-f1026e83910e)
-6. That's it!
-
+3. **Logo** > Select one of 3 logos
+4. **Change Background** > You can add a background image if you wish. Make sure to rename it to "bg.jpg"
